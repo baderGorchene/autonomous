@@ -1,1 +1,1 @@
-Fix pytest environment issue
+Finalize verification and documentation
