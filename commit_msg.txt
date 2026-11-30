@@ -1,1 +1,1 @@
-Ensure correct test suite execution setup
+Verify test execution and finish project
