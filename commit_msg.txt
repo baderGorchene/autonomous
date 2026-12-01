@@ -1,1 +1,1 @@
-Ensure all requirements and test execution setup are verified
+Fix environment setup and ensure pytest environment verification
