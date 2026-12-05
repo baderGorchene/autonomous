@@ -1,1 +1,1 @@
-Ensure pytest is available and configured
+Ensure testing setup and configuration are verified
