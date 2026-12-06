@@ -1,1 +1,1 @@
-Fix dependency and verification state
+Project fully completed

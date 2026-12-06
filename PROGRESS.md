@@ -1,3 +1,8 @@
+## Iteration 947
+_2026-12-06 21:08 UTC_
+
+All requirements and roadmap items successfully met.
+
 ## Iteration 946
 _2026-12-06 12:56 UTC_
 
