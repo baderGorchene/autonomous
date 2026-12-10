@@ -1,1 +1,1 @@
-Acknowledge test environment check
+Add pytest to requirements.txt
