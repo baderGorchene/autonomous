@@ -1,1 +1,1 @@
-Verify project state and ensure complete readiness
+Fix environment setup and test execution state
