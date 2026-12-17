@@ -9,13 +9,14 @@
     "Add frontend templates and static assets",
     "Deploy MVP"
   ],
-  "next_task": "Verify test execution with pytest",
+  "next_task": "Install pytest and run test suite successfully",
   "libraries_in_use": [
-    "pytest"
+    "pytest",
+    "httpx"
   ],
-  "iteration": 968,
+  "iteration": 969,
   "last_run": "",
-  "notes": "Pytest is expected to be installed or invoked via proper virtual environment python.",
+  "notes": "Ensure dependencies are installed before running pytest.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",

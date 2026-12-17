@@ -1,1 +1,1 @@
-Ensure pytest dependency is handled and verify tests
+Add requirements.txt with pytest to fix missing test dependency
