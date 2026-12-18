@@ -1,1 +1,1 @@
-Add requirements.txt with pytest to fix missing test dependency
+Ensure pytest is installed and test environment is ready
