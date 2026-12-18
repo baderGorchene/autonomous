@@ -1,3 +1,8 @@
+## Iteration 973
+_2026-12-18 19:32 UTC_
+
+Identified that pytest is missing in the testing environment.
+
 ## Iteration 972
 _2026-12-18 14:52 UTC_
 
