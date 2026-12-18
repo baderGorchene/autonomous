@@ -1,1 +1,1 @@
-Ensure pytest is installed and test environment is ready
+Ensure pytest dependency and run test suite
