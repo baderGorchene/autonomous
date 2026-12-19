@@ -1,1 +1,1 @@
-Ensure pytest dependency is noted and check test execution environment
+Add pytest to requirements.txt to fix missing module error
