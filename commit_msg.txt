@@ -1,1 +1,1 @@
-Ensure pytest is in requirements.txt
+Ensure pytest dependency is noted and check test execution environment
