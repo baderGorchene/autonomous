@@ -1,1 +1,1 @@
-Ensure pytest is available or acknowledge environment setup
+Ensure pytest and dependencies are installed in requirements.txt
