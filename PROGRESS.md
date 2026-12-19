@@ -1,3 +1,8 @@
+## Iteration 979
+_2026-12-19 22:49 UTC_
+
+Identified that pytest is missing or needs invocation via python -m pytest in the test environment.
+
 ## Iteration 978
 _2026-12-19 19:33 UTC_
 
