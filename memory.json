@@ -10,14 +10,14 @@
     "Deploy MVP",
     "Run tests successfully"
   ],
-  "next_task": "Run tests successfully with pytest installed",
+  "next_task": "Run tests successfully",
   "libraries_in_use": [
     "pytest",
     "httpx"
   ],
-  "iteration": 975,
+  "iteration": 976,
   "last_run": "",
-  "notes": "Ensuring pytest is available for test execution.",
+  "notes": "pytest was missing from requirements.txt in the test runner environment.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",
