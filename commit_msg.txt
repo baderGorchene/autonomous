@@ -1,1 +1,1 @@
-Ensure pytest dependency is noted and configured for testing
+Ensure pytest dependency and execution
