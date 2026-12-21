@@ -1,3 +1,8 @@
+## Iteration 986
+_2026-12-21 12:40 UTC_
+
+Added pytest and testing dependencies to requirements.txt so that test runs succeed.
+
 ## Iteration 985
 _2026-12-21 04:21 UTC_
 
