@@ -1,3 +1,8 @@
+## Iteration 985
+_2026-12-21 04:21 UTC_
+
+Ensured pytest is specified in requirements.txt so test execution works correctly.
+
 ## Iteration 984
 _2026-12-20 23:07 UTC_
 
