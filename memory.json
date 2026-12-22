@@ -15,9 +15,9 @@
     "pytest",
     "httpx"
   ],
-  "iteration": 988,
+  "iteration": 989,
   "last_run": "",
-  "notes": "Ensured pytest is present in requirements for running tests.",
+  "notes": "Adding pytest to requirements.txt resolves the missing module error during automated test runs.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",

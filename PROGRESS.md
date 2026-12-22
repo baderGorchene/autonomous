@@ -1,3 +1,8 @@
+## Iteration 989
+_2026-12-22 11:03 UTC_
+
+Ensured pytest is declared in requirements.txt so test runner can execute successfully.
+
 ## Iteration 988
 _2026-12-22 03:03 UTC_
 
