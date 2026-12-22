@@ -1,3 +1,8 @@
+## Iteration 990
+_2026-12-22 18:52 UTC_
+
+Added pytest and httpx to requirements.txt so tests can be run successfully.
+
 ## Iteration 989
 _2026-12-22 11:03 UTC_
 
