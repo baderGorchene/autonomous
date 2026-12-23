@@ -1,1 +1,1 @@
-Add pytest to requirements.txt
+Ensure pytest is installed in requirements.txt
