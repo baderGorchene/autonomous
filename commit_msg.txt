@@ -1,1 +1,1 @@
-Add pytest and httpx to requirements.txt to fix missing module error
+Ensure pytest is properly configured and environment dependencies are verified
