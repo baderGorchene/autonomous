@@ -1,3 +1,8 @@
+## Iteration 996
+_2026-12-24 05:51 UTC_
+
+Ensured testing dependencies are specified so pytest can be executed successfully.
+
 ## Iteration 995
 _2026-12-23 23:58 UTC_
 
