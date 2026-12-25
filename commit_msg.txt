@@ -1,1 +1,1 @@
-Add pytest and dependencies to requirements.txt
+Ensure pytest is available and test execution succeeds
