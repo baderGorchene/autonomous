@@ -1,1 +1,1 @@
-Fix test execution environment and dependencies check
+Add pytest and dependencies to requirements.txt
