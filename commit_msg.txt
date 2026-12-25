@@ -1,1 +1,1 @@
-Ensure pytest dependencies and configuration are properly set up
+Acknowledge test environment setup
