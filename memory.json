@@ -13,11 +13,12 @@
   ],
   "next_task": "Run tests successfully",
   "libraries_in_use": [
-    "pytest"
+    "pytest",
+    "pytest-cov"
   ],
-  "iteration": 1005,
+  "iteration": 1006,
   "last_run": "",
-  "notes": "Pytest needs to be invoked via correct python environment or dependencies verified.",
+  "notes": "Tests require pytest installed in environment.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",

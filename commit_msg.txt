@@ -1,1 +1,1 @@
-Ensure pytest dependency is noted and environment is ready
+Ensure pytest is installed and tests pass
