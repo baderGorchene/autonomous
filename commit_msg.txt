@@ -1,1 +1,1 @@
-Acknowledge test execution environment
+Ensure pytest dependency is noted and environment is ready
