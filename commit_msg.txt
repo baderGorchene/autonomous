@@ -1,1 +1,1 @@
-Fix pytest environment installation task
+Fix pytest not found in environment
