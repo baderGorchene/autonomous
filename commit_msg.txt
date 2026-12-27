@@ -1,1 +1,1 @@
-Fix test execution environment and dependencies check
+Ensure test requirements and pytest dependencies are correctly noted and configured
