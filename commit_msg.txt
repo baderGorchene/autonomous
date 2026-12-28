@@ -1,1 +1,1 @@
-Acknowledge test module issue
+Ensure pytest dependency and environment are correct for running test suite
