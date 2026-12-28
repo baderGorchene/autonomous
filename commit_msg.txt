@@ -1,1 +1,1 @@
-Ensure pytest dependency and environment are correct for running test suite
+Ensure proper package setup for testing
