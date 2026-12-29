@@ -1,1 +1,1 @@
-Ensure proper package setup for testing
+Verify test environment and dependencies
