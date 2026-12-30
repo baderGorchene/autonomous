@@ -1,1 +1,1 @@
-Finalize MVP implementation and verification
+Fix test execution environment and dependencies check
