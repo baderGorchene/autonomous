@@ -1,1 +1,1 @@
-Fix test execution environment and dependencies check
+Verify test suite execution environment
