@@ -1,1 +1,1 @@
-Verify test execution and check environment dependencies
+Ensure correct test execution environment
