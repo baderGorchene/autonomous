@@ -1,1 +1,1 @@
-Ensure correct test execution environment
+Fix pytest invocation by installing pytest and dependencies
