@@ -1,1 +1,1 @@
-Add requirements.txt with pytest to fix missing module error
+Ensure testing configuration and verify dependencies

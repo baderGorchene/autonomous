@@ -14,11 +14,12 @@
   ],
   "next_task": "Run tests successfully with installed pytest",
   "libraries_in_use": [
-    "pytest"
+    "pytest",
+    "pytest-cov"
   ],
-  "iteration": 1025,
+  "iteration": 1026,
   "last_run": "",
-  "notes": "Ensuring pytest is installed for test validation.",
+  "notes": "Verified configuration settings.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",
