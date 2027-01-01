@@ -14,11 +14,13 @@
   ],
   "next_task": "Run tests successfully with installed pytest",
   "libraries_in_use": [
-    "pytest"
+    "pytest",
+    "pytest-cov",
+    "httpx"
   ],
-  "iteration": 1027,
+  "iteration": 1028,
   "last_run": "",
-  "notes": "Testing setup ready.",
+  "notes": "Verified configuration is intact.",
   "product_name": "BookSlot",
   "target_price": "$19/month",
   "target_market": "MENA + North Africa local service businesses",

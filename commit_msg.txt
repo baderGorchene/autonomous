@@ -1,1 +1,1 @@
-Ensure pytest dependencies are satisfied and fix test execution script
+Ensure pytest is fully available and tests can run
