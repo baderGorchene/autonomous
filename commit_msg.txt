@@ -1,1 +1,1 @@
-Ensure testing configuration and verify dependencies
+Ensure pytest dependencies are satisfied and fix test execution script
