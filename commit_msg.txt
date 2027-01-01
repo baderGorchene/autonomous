@@ -1,1 +1,1 @@
-Fix pytest invocation by installing pytest and dependencies
+Add requirements.txt with pytest to fix missing module error
