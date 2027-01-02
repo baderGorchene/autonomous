@@ -1,1 +1,1 @@
-Ensure pytest is available or tests are invoked correctly
+Ensure pytest is installed and execute tests
